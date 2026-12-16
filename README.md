@@ -5,13 +5,15 @@
 
 ### Hi, I'm Damian
 
-Full-stack developer and AI engineer from Bari, Italy. Since 2018 I've been building enterprise software: microservice architectures, complex web apps and products powered by AI. By day it's **C# / .NET 10** and **Angular 22**; by night it's side projects in TypeScript and Rust.
+Full-stack developer and AI engineer from Bari, Italy. Since 2018 I've been building enterprise software: microservice architectures, complex web apps and products powered by AI. By day it's **C# / .NET 10** and **Angular 22**; in my own time I build independent projects in TypeScript and Rust.
 
 **[damiantateo.com](https://damiantateo.com)** · [LinkedIn](https://www.linkedin.com/in/damiantateo99dev) · damiantateo@gmail.com
 
 ---
 
-#### What I'm building
+#### Independent projects
+
+Personal projects I design, build and ship on my own, in my spare time. No client, no team: just ideas I wanted to exist.
 
 | Project | What it is | Status |
 |---|---|---|
@@ -19,6 +21,11 @@ Full-stack developer and AI engineer from Bari, Italy. Since 2018 I've been buil
 | **[Ideal-eco](https://github.com/DamnedMe/Ideal-eco)** | Phone companion of Ideal: worktrees, diffs, commits, SQL and releases from your pocket | Beta |
 | **[Trillo](https://github.com/DamnedMe/trillo)** | Team chat in Rust + Slint: end-to-end encrypted messages, calls and video calls (MLS), files, polls, meetings | v0.8 |
 | **[EpicFeed](https://github.com/DamnedMe/EpicFeed)** | Turns a student platform's lessons into a TikTok-style learning feed | Demo |
+
+#### Shipped for clients
+
+| Project | What it is | Status |
+|---|---|---|
 | **[VistaApp](https://vistaapp.it)** | Vision tests and training for amblyopia therapy, in production with real users | Live |
 | **[InsideAuto](https://insideautorent.it)** | Car and scooter rental and sales platform, full-stack and DevOps | Live |
 
