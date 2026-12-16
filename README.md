@@ -3,24 +3,24 @@
   <img src="banner-light.svg" alt="Damian Tateo · Full-Stack Developer & AI Engineer" width="100%">
 </picture>
 
-### Hi, I'm Damian 👋
+### Hi, I'm Damian
 
 Full-stack developer and AI engineer from Bari, Italy. Since 2018 I've been building enterprise software: microservice architectures, complex web apps and products powered by AI. By day it's **C# / .NET 10** and **Angular 22**; by night it's side projects in TypeScript and Rust.
 
-🌐 **[damiantateo.com](https://damiantateo.com)** · 💼 [LinkedIn](https://www.linkedin.com/in/damiantateo99dev) · ✉️ damiantateo@gmail.com
+**[damiantateo.com](https://damiantateo.com)** · [LinkedIn](https://www.linkedin.com/in/damiantateo99dev) · damiantateo@gmail.com
 
 ---
 
 #### What I'm building
 
-| | Project | What it is | Status |
-|---|---|---|---|
-| 🧰 | **[Ideal](https://github.com/DamnedMe/Ideal)** | Lightweight desktop IDE for .NET developers: Git worktrees, C# navigation (Roslyn), SQL Server and Azure DevOps in one window. [ideal.damiantateo.com](https://ideal.damiantateo.com) | Beta |
-| 📱 | **[Ideal-eco](https://github.com/DamnedMe/Ideal-eco)** | Phone companion of Ideal: worktrees, diffs, commits, SQL and releases from your pocket | Beta |
-| 💬 | **[Trillo](https://github.com/DamnedMe/trillo)** | Team chat in Rust + Slint: end-to-end encrypted messages, calls and video calls (MLS), files, polls, meetings | v0.8 |
-| 🎞️ | **[EpicFeed](https://github.com/DamnedMe/EpicFeed)** | Turns a student platform's lessons into a TikTok-style learning feed | Demo |
-| 👁️ | **[VistaApp](https://vistaapp.it)** | Vision tests and training for amblyopia therapy, in production with real users | Live |
-| 🚗 | **[InsideAuto](https://insideautorent.it)** | Car and scooter rental and sales platform, full-stack and DevOps | Live |
+| Project | What it is | Status |
+|---|---|---|
+| **[Ideal](https://github.com/DamnedMe/Ideal)** | Lightweight desktop IDE for .NET developers: Git worktrees, C# navigation (Roslyn), SQL Server and Azure DevOps in one window. [ideal.damiantateo.com](https://ideal.damiantateo.com) | Beta |
+| **[Ideal-eco](https://github.com/DamnedMe/Ideal-eco)** | Phone companion of Ideal: worktrees, diffs, commits, SQL and releases from your pocket | Beta |
+| **[Trillo](https://github.com/DamnedMe/trillo)** | Team chat in Rust + Slint: end-to-end encrypted messages, calls and video calls (MLS), files, polls, meetings | v0.8 |
+| **[EpicFeed](https://github.com/DamnedMe/EpicFeed)** | Turns a student platform's lessons into a TikTok-style learning feed | Demo |
+| **[VistaApp](https://vistaapp.it)** | Vision tests and training for amblyopia therapy, in production with real users | Live |
+| **[InsideAuto](https://insideautorent.it)** | Car and scooter rental and sales platform, full-stack and DevOps | Live |
 
 #### Stack
 
